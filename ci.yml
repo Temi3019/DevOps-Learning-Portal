@@ -1,6 +1,6 @@
 name: DevOps Learning Portal CI
 
-'on':
+on:
   push:
     branches:
       - main
